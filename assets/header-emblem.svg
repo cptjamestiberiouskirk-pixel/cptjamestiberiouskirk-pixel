@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="emblemTitle">
+  <title id="emblemTitle">Dual-Track Portfolio Emblem</title>
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="152" height="152" rx="28" fill="#0B1324" stroke="#263B63" stroke-width="3" />
+  <g transform="translate(80, 80)">
+    <circle cx="0" cy="0" r="58" fill="#09101D" stroke="url(#ringGrad)" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="48" fill="none" stroke="#243B61" stroke-width="1.2" stroke-dasharray="4 4" />
+    <ellipse cx="0" cy="0" rx="44" ry="18" transform="rotate(-24)" fill="none" stroke="#38BDF8" stroke-width="1.8" />
+    <circle cx="36" cy="-16" r="3.5" fill="#F59E0B" />
+    <g stroke="#38BDF8" stroke-width="2" fill="#09101D">
+      <line x1="-24" y1="20" x2="-8" y2="29" />
+      <line x1="-8" y1="29" x2="13" y2="23" />
+      <circle cx="-24" cy="20" r="3.8" fill="#38BDF8" />
+      <circle cx="-8" cy="29" r="3.8" />
+      <circle cx="13" cy="23" r="3.8" fill="#38BDF8" />
+    </g>
+    <polygon points="0,-34 18,12 0,3 -18,12" fill="#F8FAFC" stroke="#38BDF8" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="0,-34 0,3 18,12" fill="#CBD5E1" />
+    <polygon points="0,-14 5,0 0,3 -5,0" fill="#F59E0B" />
+  </g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Jim Burke (@cptjamestiberiouskirk-pixel) - AI Coding Agent Tooling and Retro Space-Sim Remakes</title>
+  <desc id="bannerDesc">Dual-track engineering portfolio banner highlighting multi-agent memory and guardrails alongside 1986 Starflight remakes and browser space sandboxes.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101D" />
+      <stop offset="55%" stop-color="#0E1A2F" />
+      <stop offset="100%" stop-color="#13223D" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="emblemRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card Frame (crisp on both GitHub Light and Dark backgrounds) -->
+  <rect x="2" y="2" width="956" height="216" rx="14" fill="url(#bgGrad)" stroke="#2A3F66" stroke-width="2" />
+  <rect x="10" y="10" width="940" height="200" rx="10" fill="none" stroke="#1B2B48" stroke-width="1" />
+
+  <!-- Subtle Technical Grid Lines -->
+  <g stroke="#182742" stroke-width="1" opacity="0.65">
+    <line x1="230" y1="12" x2="230" y2="208" />
+    <line x1="12" y1="54" x2="948" y2="54" />
+    <line x1="12" y1="168" x2="948" y2="168" />
+  </g>
+
+  <!-- Corner Brackets -->
+  <g fill="none" stroke-width="2" stroke-linecap="square">
+    <path d="M 18 32 L 18 18 L 32 18" stroke="#38BDF8" />
+    <path d="M 928 18 L 942 18 L 942 32" stroke="#F59E0B" />
+    <path d="M 18 188 L 18 202 L 32 202" stroke="#38BDF8" />
+    <path d="M 928 202 L 942 202 L 942 188" stroke="#F59E0B" />
+  </g>
+
+  <!-- Starfield Accents -->
+  <g fill="#E2E8F0">
+    <circle cx="46" cy="42" r="1.3" opacity="0.7" />
+    <circle cx="192" cy="36" r="1.6" opacity="0.85" />
+    <circle cx="58" cy="180" r="1.2" opacity="0.6" />
+    <circle cx="198" cy="176" r="1.5" opacity="0.75" />
+    <circle cx="885" cy="38" r="1.4" opacity="0.7" />
+    <circle cx="912" cy="84" r="1.1" opacity="0.5" />
+    <circle cx="862" cy="185" r="1.5" opacity="0.65" />
+    <circle cx="760" cy="34" r="1.2" opacity="0.55" />
+  </g>
+
+  <!-- Left Mission Patch / Dual-Track Emblem (center: 120, 110) -->
+  <g transform="translate(120, 110)">
+    <!-- Outer Compass Ring -->
+    <circle cx="0" cy="0" r="66" fill="#0A1324" stroke="url(#emblemRing)" stroke-width="2" />
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#243B61" stroke-width="1" stroke-dasharray="4 4" />
+
+    <!-- Elliptical Orbit Path -->
+    <ellipse cx="0" cy="0" rx="50" ry="20" transform="rotate(-24)" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.85" />
+    <circle cx="41" cy="-18" r="3.5" fill="#F59E0B" />
+
+    <!-- Agent Memory Graph Nodes (Left/Bottom arc) -->
+    <g stroke="#38BDF8" stroke-width="1.8" fill="#09101D">
+      <line x1="-28" y1="22" x2="-10" y2="32" />
+      <line x1="-10" y1="32" x2="14" y2="26" />
+      <circle cx="-28" cy="22" r="4" fill="#38BDF8" />
+      <circle cx="-10" cy="32" r="4" />
+      <circle cx="14" cy="26" r="4" fill="#38BDF8" />
+    </g>
+
+    <!-- Stylized Classic Starship Vector (Center/Upward) -->
+    <polygon points="0,-38 20,14 0,4 -20,14" fill="#F8FAFC" stroke="#38BDF8" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="0,-38 0,4 20,14" fill="#CBD5E1" />
+    <polygon points="0,-16 6,0 0,3 -6,0" fill="#F59E0B" />
+
+    <!-- Cardinal Ticks -->
+    <g stroke="#64748B" stroke-width="1.5">
+      <line x1="0" y1="-66" x2="0" y2="-60" />
+      <line x1="0" y1="60" x2="0" y2="66" />
+      <line x1="-66" y1="0" x2="-60" y2="0" />
+      <line x1="60" y1="0" x2="66" y2="0" />
+    </g>
+  </g>
+
+  <!-- Right Content Block -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace">
+    <text x="262" y="40" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="1.8">
+      JIM BURKE // @CPTJAMESTIBERIOUSKIRK-PIXEL
+    </text>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="262" y="88" fill="#F8FAFC" font-size="28" font-weight="800" letter-spacing="-0.3">
+      AI Coding Agent Tooling &amp;
+    </text>
+    <text x="262" y="122" fill="#F8FAFC" font-size="28" font-weight="800" letter-spacing="-0.3">
+      Retro Space-Sim Remakes
+    </text>
+  </g>
+
+  <!-- Gradient Divider Accent -->
+  <rect x="262" y="138" width="644" height="2.5" rx="1.25" fill="url(#accentLine)" />
+
+  <!-- Dual-Track Status Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600">
+    <!-- Track 01 Pill -->
+    <rect x="262" y="156" width="308" height="30" rx="6" fill="#0D223A" stroke="#0284C7" stroke-width="1.2" />
+    <circle cx="278" cy="171" r="4" fill="#38BDF8" />
+    <text x="290" y="175" fill="#E0F2FE">TRACK 01: AGENT MEMORY &amp; GUARDRAILS</text>
+
+    <!-- Track 02 Pill -->
+    <rect x="582" y="156" width="328" height="30" rx="6" fill="#271C0C" stroke="#D97706" stroke-width="1.2" />
+    <circle cx="598" cy="171" r="4" fill="#F59E0B" />
+    <text x="610" y="175" fill="#FEF3C7">TRACK 02: STARFLIGHT &amp; SPACE SANDBOXES</text>
+  </g>
+</svg>
