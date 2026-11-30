@@ -31,7 +31,7 @@
         <img src="https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Antigravity-0284c7?style=flat-square" alt="Claude Code, Codex, Antigravity" />
         <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License" />
       </p>
-      <p>Per-project handoff notes for Claude Code, Codex, and Antigravity, kept under 8,500 characters. Shows commits made since the note was written, and runs disk writes under Node's permission model with no network access.</p>
+      <p>Shared per-repo handoff notes across Claude Code, Codex, and Antigravity. Parallel sessions and worktrees share state without overwriting each other's lines, hooks ask for checkpoints before reboots (and before auto-compaction in Claude Code, where state is re-injected afterwards), and writes run under Node's permission model with no network access.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest"><strong>Latest Release (v0.6.3)</strong></a> ·
@@ -137,7 +137,7 @@ flowchart LR
     E --> A
 ```
 
-- **Session handoffs ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark)):** Every session starts with a short note showing what was done and what commits were made since. The note stays under 8,500 characters, and writes stay inside the memory folder through Node's permission model.
+- **Session handoffs ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark)):** Claude Code, Codex, and Antigravity share one version-checked handoff per repo without clobbering each other's lines. Sessions start with the note plus commits made since the handoff's `HEAD`, get checkpoint reminders at milestones and before reboots (plus pre-compaction prompts and post-compaction re-injection in Claude Code), and run writes inside the memory folder under Node's permission model.
 - **Lessons and rules ([lessons-learned](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned)):** When an agent makes a mistake, the fix and its root cause go into `LESSONS.md`. Lessons seen twice move into `PLAYBOOK.md`, and the agent checks them before editing code or committing.
 - **Automated game tests:** Test suites keep mechanics working during agent refactors: 276 test scenarios (1,513 checks) in Unity for `starflight-unity-port`, and Playwright browser tests for `deep-belt`.
 
