@@ -4,7 +4,7 @@
 
 <br />
 
-**Building practical memory and guardrail plugins for AI coding agents alongside faithful remakes and browser sandboxes inspired by 1986 *Starflight*.**
+**Remaking 1986 *Starflight* in Unity and making space games for the browser. Along the way, I wrote the tools I needed to keep coding agents from losing state between sessions or making the same mistake twice.**
 
 [![Play Deep Belt](https://img.shields.io/badge/Play_In_Browser-Deep_Belt-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cptjamestiberiouskirk-pixel.github.io/deep-belt/)
 [![Starflight Unity 6](https://img.shields.io/badge/Win64_Release-Starflight_v1.4.0-d97706?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/releases/latest)
@@ -126,7 +126,7 @@
 
 ## Agent-Driven Engineering Loop
 
-The agent tooling repositories were built directly out of day-to-day multi-session game engineering needs, keeping Claude Code, Codex, and Antigravity aligned across hundreds of pull requests without context drift or repeated regressions.
+Both agent plugins grew out of working on the game repos above, so new sessions in Claude Code, Codex, and Antigravity pick up where the last one stopped instead of forgetting past decisions or reintroducing old bugs across hundreds of pull requests.
 
 ```mermaid
 flowchart LR
