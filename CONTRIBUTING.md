@@ -11,6 +11,6 @@ This repository hosts the GitHub profile overview for `@cptjamestiberiouskirk-pi
 
 Small fixes for broken URLs, typos, or SVG rendering issues in `README.md` and `assets/` are welcome:
 
-1. Keep descriptions concise and verify every fact, version tag, and license badge against the target repository.
-2. Ensure any SVG edits under `assets/` are valid XML, use zero external network resources, and render cleanly in both GitHub light and dark themes.
-3. Verify that all Markdown links and heading anchors resolve cleanly before opening a pull request.
+1. Keep descriptions concise and check every fact, version tag, and license badge against the target repository.
+2. Check that any SVG edits under `assets/` are valid XML, load no external network resources, and look right on both light and dark themes.
+3. Check that all Markdown links and heading anchors resolve before opening a pull request.

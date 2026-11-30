@@ -11,7 +11,7 @@
 [![Trailmark Plugin](https://img.shields.io/badge/Agent_Memory-Trailmark_v0.6.3-0f766e?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest)
 [![Lessons Learned Plugin](https://img.shields.io/badge/Agent_Guardrails-Lessons_Learned_v0.4.0-4f46e5?style=for-the-badge&logo=git&logoColor=white)](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest)
 
-[Featured Repositories](#featured-repositories) · [Agent-Driven Engineering Loop](#agent-driven-engineering-loop) · [Tech Stack & Tools](#tech-stack--tools)
+[Featured Repositories](#featured-repositories) · [How the Tools and Games Fit Together](#how-the-tools-and-games-fit-together) · [Tech Stack & Tools](#tech-stack--tools)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 ## Featured Repositories
 
-### Track 1: AI Coding Agent Tooling
+### Coding Agent Tools
 
 <table>
   <tr>
@@ -31,7 +31,7 @@
         <img src="https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Antigravity-0284c7?style=flat-square" alt="Claude Code, Codex, Antigravity" />
         <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License" />
       </p>
-      <p>Bounded per-project session handoff memory (<code>&lt;8,500</code> chars) shared across Claude Code, Codex, and Antigravity. Reconciles each note against recent <code>git</code> commits on session start and enforces scoped disk writes under Node's <code>--permission</code> sandbox with zero network traffic.</p>
+      <p>Per-project handoff notes for Claude Code, Codex, and Antigravity, kept under 8,500 characters. Shows commits made since the note was written, and runs disk writes under Node's permission model with no network access.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest"><strong>Latest Release (v0.6.3)</strong></a> ·
@@ -46,7 +46,7 @@
         <img src="https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex-4f46e5?style=flat-square" alt="Claude Code and Codex" />
         <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License" />
       </p>
-      <p>Mistake-prevention plugin for Claude Code, Codex, and <code>AGENTS.md</code>-compatible tools that pairs a structured <code>LESSONS.md</code> log with <code>PLAYBOOK.md</code> pre-task topic checks. Converts recurring review findings into project-local guardrails so coding agents stop repeating past mistakes.</p>
+      <p>A lessons log (<code>LESSONS.md</code>) and playbook (<code>PLAYBOOK.md</code>) for Claude Code, Codex, and other agents. Checks past mistakes before editing or committing so the agent stops repeating the same bugs.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.4.0)</strong></a> ·
@@ -56,7 +56,7 @@
   </tr>
 </table>
 
-### Track 2: Space Sims & Classic Remakes
+### Space Games & Remakes
 
 <table>
   <tr>
@@ -68,7 +68,7 @@
         <img src="https://img.shields.io/badge/Platform-Windows_x64-0284c7?style=flat-square" alt="Windows x64" />
         <img src="https://img.shields.io/badge/License-Unlicense-64748b?style=flat-square" alt="Unlicense" />
       </p>
-      <p>Complete, faithful 3D remake of the 1986 space exploration classic <em>Starflight</em> rebuilt in Unity 6 across all 270 star systems and 811 deterministic planets. Ships with textured vessels and ruins, 15 UI color schemes, custom music and SFX, and 276 automated scene test scenarios.</p>
+      <p>A 3D remake of 1986 <em>Starflight</em> in Unity 6, with all 270 star systems and 811 planets. Includes ship models, surface terrain, alien comms, 15 UI themes, music and sound effects, and 276 automated test scenarios.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/releases/latest"><strong>Download Win64 (v1.4.0)</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port"><strong>Repository</strong></a> ·
@@ -83,7 +83,7 @@
         <img src="https://img.shields.io/badge/Vite-Playwright-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite and Playwright" />
         <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License" />
       </p>
-      <p>Self-contained browser space mining sandbox set in the Harrow system. Pilot the Ferrier mining frigate, tune mining laser frequencies to asteroid seams, dock at Harrow Station to trade ore and fit ship modules, and verify gameplay via headless Playwright runs.</p>
+      <p>A 2D space mining game for the browser, built with TypeScript and React. Pilot a mining ship in the Harrow belt, match lasers to mineral seams, and dock at Harrow Station to sell ore and buy upgrades. Gameplay is tested in Chromium with Playwright.</p>
       <p>
         <a href="https://cptjamestiberiouskirk-pixel.github.io/deep-belt/"><strong>Play Live in Browser</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt"><strong>Repository</strong></a>
@@ -99,7 +99,7 @@
         <img src="https://img.shields.io/badge/Status-Source--Available_Preview-d97706?style=flat-square" alt="Source-Available Preview" />
         <img src="https://img.shields.io/badge/License-Personal_Use-b45309?style=flat-square" alt="Source-Available Personal-Use License" />
       </p>
-      <p>Single-player space exploration RPG inspired by 1986 <em>Starflight</em> with painted cartoon scenery, voiced crew and alien encounters, orbital science surveys, and surface rover expeditions. Published as a source-available preview for personal play and code study.</p>
+      <p>A space exploration RPG inspired by 1986 <em>Starflight</em>, with painted cartoon art, voiced alien and crew dialog, planetary surveys, and terrain rover driving. Source-available preview for personal play; see LICENSE.md.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public/blob/main/PLAYER_GUIDE.md"><strong>Player Guide</strong></a> ·
@@ -114,7 +114,7 @@
         <img src="https://img.shields.io/badge/Index-FNV--1a_32--bit-4f46e5?style=flat-square" alt="FNV-1a 32-bit Hash" />
         <img src="https://img.shields.io/badge/License-Personal_Use-b45309?style=flat-square" alt="Source-Available Personal-Use" />
       </p>
-      <p>Streaming voice-pack repository serving 552 alien comm lines (<code>aliens/&lt;id&gt;.mp3</code>) and 972 bridge crew banter clips (<code>crew/&lt;hash&gt;.mp3</code>) on demand so remake game downloads stay small. Crew recordings resolve directly from spoken text via 8-hex UTF-8 FNV-1a 32-bit hashes.</p>
+      <p>Voice recordings for Starflight alien comms (552 lines) and crew bridge dialog (972 lines). Games load clips on demand so downloads stay small. Crew lines are named by the 32-bit FNV-1a hash of their text.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices"><strong>Repository</strong></a>
       </p>
@@ -124,22 +124,22 @@
 
 ---
 
-## Agent-Driven Engineering Loop
+## How the Tools and Games Fit Together
 
 Both agent plugins grew out of working on the game repos above, so new sessions in Claude Code, Codex, and Antigravity pick up where the last one stopped instead of forgetting past decisions or reintroducing old bugs across hundreds of pull requests.
 
 ```mermaid
 flowchart LR
-    A["Session Start (Claude Code / Codex / Antigravity)"] --> B["Trailmark Handoff (<8,500 chars + git diff)"]
-    B --> C["Playbook Lookup (PLAYBOOK.md -> LESSONS.md)"]
-    C --> D["Game & Tooling Commits + Headless Verification"]
-    D --> E["Sandboxed Checkpoint & New Lesson Capture"]
+    A["Session Start"] --> B["Trailmark Handoff (<8,500 chars + commits)"]
+    B --> C["Check Playbook & Lessons (PLAYBOOK.md)"]
+    C --> D["Code Changes & Tests"]
+    D --> E["Checkpoint & Log Lessons"]
     E --> A
 ```
 
-- **Bounded Session Continuity ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark))**: Every session opens with a compact handoff note reconciled against `git` commits made since the note was written, and updates stay locked inside the project memory folder via `node --permission`.
-- **Project-Local Mistake Memory ([lessons-learned](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned))**: Recurring review findings and subtle platform edge cases become indexed entries in `LESSONS.md` and `PLAYBOOK.md`, checked before agents edit build scripts, shaders, or save formats.
-- **Deterministic Game Verification**: Pairing persistent agent context with headless Unity playthrough harnesses (`starflight-unity-port`, 1,513 checks across 276 scenarios) and browser Playwright test suites (`deep-belt`) keeps gameplay mechanics faithful across refactors.
+- **Session handoffs ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark)):** Every session starts with a short note showing what was done and what commits were made since. The note stays under 8,500 characters, and writes stay inside the memory folder through Node's permission model.
+- **Lessons and rules ([lessons-learned](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned)):** When an agent makes a mistake, the fix and its root cause go into `LESSONS.md`. Lessons seen twice move into `PLAYBOOK.md`, and the agent checks them before editing code or committing.
+- **Automated game tests:** Test suites keep mechanics working during agent refactors: 276 test scenarios (1,513 checks) in Unity for `starflight-unity-port`, and Playwright browser tests for `deep-belt`.
 
 ---
 
