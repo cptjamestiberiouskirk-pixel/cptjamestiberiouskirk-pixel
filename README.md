@@ -68,7 +68,7 @@
         <img src="https://img.shields.io/badge/Platform-Windows_x64-0284c7?style=flat-square" alt="Windows x64" />
         <img src="https://img.shields.io/badge/License-Unlicense-64748b?style=flat-square" alt="Unlicense" />
       </p>
-      <p>A 3D remake of 1986 <em>Starflight</em> in Unity 6 across all 270 star systems and 811 deterministic planets, reaching 96/96 roadmap parity with GPU planet shaders, 3D ships and lifeforms, 15 dark/light UI color schemes, custom audio, and a headless play-mode harness (276 scenarios, 1,513 checks on v1.4.0).</p>
+      <p>A 3D remake of 1986 <em>Starflight</em> in Unity 6 across all 270 star systems and 811 deterministic planets. Covers all 96/96 roadmap items from the original game and its code, with GPU planet shaders, 3D ships and lifeforms, 15 dark/light UI color schemes, custom audio, and a headless play-mode test harness (276 scenarios and 1,513 checks on v1.4.0; 307 scenarios on master).</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/releases/latest"><strong>Download Win64 (v1.4.0)</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port"><strong>Repository</strong></a> ·
@@ -83,7 +83,7 @@
         <img src="https://img.shields.io/badge/Vite-Playwright-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite and Playwright" />
         <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="MIT License" />
       </p>
-      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune lasers to rock frequencies, walk 9 station terminals, progress across 7 hulls, deploy outposts, jump to Vael, and run the 3-stage Cinder Rift, verified by 408 Playwright browser tests in CI (571 defined with opt-in probes).</p>
+      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune lasers to rock frequencies, walk 9 station terminals, move up through 7 hulls, build outposts, jump to Vael, and run the 3-stage Cinder Rift. Tested in Chromium with 408 Playwright tests in CI (571 defined with opt-in probes).</p>
       <p>
         <a href="https://cptjamestiberiouskirk-pixel.github.io/deep-belt/"><strong>Play Live in Browser</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt"><strong>Repository</strong></a>
