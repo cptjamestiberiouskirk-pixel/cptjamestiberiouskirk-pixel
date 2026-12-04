@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="28" viewBox="0 0 137 28" role="img" aria-label="PowerShell 7">
+  <title>PowerShell 7</title>
+  <rect width="137" height="28" rx="5" fill="#0284C7"/>
+  <rect x="0.5" y="0.5" width="136" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><rect x="1.8" y="2.6" width="12.4" height="10.8" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><polyline points="4.5,5.6 7.5,8 4.5,10.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="8.4" y1="10.4" x2="11.4" y2="10.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g>
+  <text x="78.5" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">POWERSHELL 7</text>
+</svg>

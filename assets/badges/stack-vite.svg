@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="28" viewBox="0 0 71 28" role="img" aria-label="Vite">
+  <title>Vite</title>
+  <rect width="71" height="28" rx="5" fill="#646CFF"/>
+  <rect x="0.5" y="0.5" width="70" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><polygon points="9.2,1.6 3.4,8.8 7.5,8.8 6.6,14.4 12.6,7.1 8.4,7.1" fill="currentColor"/></g>
+  <text x="45.5" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">VITE</text>
+</svg>

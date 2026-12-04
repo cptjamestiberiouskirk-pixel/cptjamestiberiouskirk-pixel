@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="0 0 125 28" role="img" aria-label="Node.js 22+">
+  <title>Node.js 22+</title>
+  <rect width="125" height="28" rx="5" fill="#2E8540"/>
+  <rect x="0.5" y="0.5" width="124" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><path d="M8 1.5L13.6 4.7V11.3L8 14.5L2.4 11.3V4.7L8 1.5ZM6.2 5.5V10.4L8 11.4L10.3 10.1V8.6L8 9.8L7.6 9.6V5.5H6.2Z" fill="currentColor"/></g>
+  <text x="72.5" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">NODE.JS 22+</text>
+</svg>

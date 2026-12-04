@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="28" viewBox="0 0 278 28" role="img" aria-label="Agent Memory: Trailmark v0.6.3">
+  <title>Agent Memory: Trailmark v0.6.3</title>
+  <clipPath id="c">
+    <rect width="278" height="28" rx="5"/>
+  </clipPath>
+  <g clip-path="url(#c)">
+    <rect width="140" height="28" fill="#0f172a"/>
+    <rect x="140" width="138" height="28" fill="#0f766e"/>
+  </g>
+  <rect x="0.5" y="0.5" width="277" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.15"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><path d="M8 1.5L13.6 4.7V11.3L8 14.5L2.4 11.3V4.7L8 1.5ZM6.2 5.5V10.4L8 11.4L10.3 10.1V8.6L8 9.8L7.6 9.6V5.5H6.2Z" fill="currentColor"/></g>
+  <text x="80.0" y="18" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15">AGENT MEMORY</text>
+  <text x="209.0" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">TRAILMARK V0.6.3</text>
+</svg>

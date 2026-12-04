@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" viewBox="0 0 122 28" role="img" aria-label="Playwright">
+  <title>Playwright</title>
+  <rect width="122" height="28" rx="5" fill="#2EAD33"/>
+  <rect x="0.5" y="0.5" width="121" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><path d="M3 3.2H13V10.6C13 12.2 10.8 13.6 8 13.6C5.2 13.6 3 12.2 3 10.6V3.2Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="6.1" cy="6.8" r="1" fill="currentColor"/><circle cx="9.9" cy="6.8" r="1" fill="currentColor"/><path d="M5.6 9.8C6.4 10.6 9.6 10.6 10.4 9.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></g>
+  <text x="71.0" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">PLAYWRIGHT</text>
+</svg>

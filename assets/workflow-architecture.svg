@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 336" width="960" height="336" role="img" aria-labelledby="wfTitle wfDesc">
+  <title id="wfTitle">Closed-Loop Coding Agent Workflow Across Tools and Game Repositories</title>
+  <desc id="wfDesc">Five-stage animated data-flow diagram: SessionStart injects Trailmark handoff and recent commits, PreToolUse lessons gate verifies numeric rule checks, automated game and CLI test suites validate code changes, PostToolUse lint and context watches monitor progress, and sandboxed checkpoints plus lessons feed back into the next session.</desc>
+  <defs>
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F1D"/>
+      <stop offset="55%" stop-color="#0C172B"/>
+      <stop offset="100%" stop-color="#101E38"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13213A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="loopGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="wfGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182844" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes stageGlow1 { 0%, 18% { opacity: 1; } 22%, 96% { opacity: 0.78; } 100% { opacity: 1; } }
+    @keyframes stageGlow2 { 0%, 18% { opacity: 0.78; } 22%, 38% { opacity: 1; } 42%, 100% { opacity: 0.78; } }
+    @keyframes stageGlow3 { 0%, 38% { opacity: 0.78; } 42%, 58% { opacity: 1; } 62%, 100% { opacity: 0.78; } }
+    @keyframes stageGlow4 { 0%, 58% { opacity: 0.78; } 62%, 78% { opacity: 1; } 82%, 100% { opacity: 0.78; } }
+    @keyframes stageGlow5 { 0%, 78% { opacity: 0.78; } 82%, 96% { opacity: 1; } 100% { opacity: 0.78; } }
+
+    @keyframes hop1 { 0%, 14% { transform: translateX(0px); opacity: 0; } 16% { opacity: 1; } 23% { transform: translateX(18px); opacity: 1; } 25%, 100% { transform: translateX(18px); opacity: 0; } }
+    @keyframes hop2 { 0%, 34% { transform: translateX(0px); opacity: 0; } 36% { opacity: 1; } 43% { transform: translateX(18px); opacity: 1; } 45%, 100% { transform: translateX(18px); opacity: 0; } }
+    @keyframes hop3 { 0%, 54% { transform: translateX(0px); opacity: 0; } 56% { opacity: 1; } 63% { transform: translateX(18px); opacity: 1; } 65%, 100% { transform: translateX(18px); opacity: 0; } }
+    @keyframes hop4 { 0%, 74% { transform: translateX(0px); opacity: 0; } 76% { opacity: 1; } 83% { transform: translateX(18px); opacity: 1; } 85%, 100% { transform: translateX(18px); opacity: 0; } }
+
+    @keyframes returnDash {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes returnPkt {
+      0%, 84% { transform: translateX(0px); opacity: 0; }
+      87% { opacity: 1; }
+      98% { transform: translateX(-736px); opacity: 1; }
+      100% { transform: translateX(-736px); opacity: 0; }
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    .st-1 { animation: stageGlow1 10s ease-in-out infinite; }
+    .st-2 { animation: stageGlow2 10s ease-in-out infinite; }
+    .st-3 { animation: stageGlow3 10s ease-in-out infinite; }
+    .st-4 { animation: stageGlow4 10s ease-in-out infinite; }
+    .st-5 { animation: stageGlow5 10s ease-in-out infinite; }
+    .hp-1 { animation: hop1 10s linear infinite; }
+    .hp-2 { animation: hop2 10s linear infinite; }
+    .hp-3 { animation: hop3 10s linear infinite; }
+    .hp-4 { animation: hop4 10s linear infinite; }
+    .ret-line { stroke-dasharray: 7 11; animation: returnDash 2.6s linear infinite; }
+    .ret-pkt { animation: returnPkt 10s ease-in-out infinite; }
+    .live-dot { animation: livePulse 2.4s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .st-1, .st-2, .st-3, .st-4, .st-5,
+      .hp-1, .hp-2, .hp-3, .hp-4,
+      .ret-line, .ret-pkt, .live-dot {
+        animation: none !important;
+      }
+      .hp-1, .hp-2, .hp-3, .hp-4, .ret-pkt { opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="956" height="332" rx="14" fill="url(#wfBg)" stroke="#24385B" stroke-width="2"/>
+  <rect x="4" y="46" width="952" height="286" rx="12" fill="url(#wfGrid)"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="3" y="3" width="954" height="42" rx="13" fill="#070D19"/>
+  <line x1="3" y1="45" x2="957" y2="45" stroke="#1E2F4D" stroke-width="1.5"/>
+  <circle class="live-dot" cx="24" cy="24" r="4.5" fill="#38BDF8"/>
+  <circle cx="40" cy="24" r="4.5" fill="#818CF8"/>
+  <circle cx="56" cy="24" r="4.5" fill="#F59E0B"/>
+  <text x="76" y="28" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">CLOSED-LOOP AGENT ENGINEERING // SESSION MEMORY, GUARDRAILS &amp; GAME HARNESSES</text>
+  <rect x="752" y="13" width="188" height="22" rx="11" fill="#0F223D" stroke="#0284C7" stroke-width="1"/>
+  <text x="846" y="28" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">CLAUDE · CODEX · ANTIGRAVITY</text>
+
+  <!-- ==================== STAGE 1: SESSION START ==================== -->
+  <g class="st-1" transform="translate(20, 66)">
+    <rect width="168" height="172" rx="10" fill="url(#cardGrad)" stroke="#0284C7" stroke-width="1.5"/>
+    <rect width="168" height="5" rx="2.5" fill="#38BDF8"/>
+    <rect x="12" y="16" width="58" height="20" rx="5" fill="#0C2A44" stroke="#0369A1" stroke-width="1"/>
+    <text x="41" y="30" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">STAGE 1</text>
+    <text x="154" y="30" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">trailmark</text>
+
+    <text x="12" y="56" fill="#F8FAFC" font-family="Segoe UI, -apple-system, sans-serif" font-size="14" font-weight="700">Session Start</text>
+    <text x="12" y="76" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">Injects shared repo state</text>
+    <text x="12" y="92" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">before the first prompt:</text>
+
+    <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
+    <text x="20" y="121" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">&lt; 8,500 char handoff.md</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">+ 10 commits since HEAD</text>
+    <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">+ peers active in 3h</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="188" y1="152" x2="206" y2="152" stroke="#1E3A5F" stroke-width="2"/>
+  <polygon points="203,147 211,152 203,157" fill="#38BDF8"/>
+  <circle class="hp-1" cx="190" cy="152" r="3.8" fill="#7DD3FC"/>
+
+  <!-- ==================== STAGE 2: LESSONS GATE ==================== -->
+  <g class="st-2" transform="translate(212, 66)">
+    <rect width="168" height="172" rx="10" fill="url(#cardGrad)" stroke="#4F46E5" stroke-width="1.5"/>
+    <rect width="168" height="5" rx="2.5" fill="#818CF8"/>
+    <rect x="12" y="16" width="58" height="20" rx="5" fill="#1E1B4B" stroke="#4338CA" stroke-width="1"/>
+    <text x="41" y="30" text-anchor="middle" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">STAGE 2</text>
+    <text x="156" y="30" text-anchor="end" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">lessons</text>
+
+    <text x="12" y="56" fill="#F8FAFC" font-family="Segoe UI, -apple-system, sans-serif" font-size="14" font-weight="700">Lessons Gate</text>
+    <text x="12" y="76" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">Holds edits, commits &amp;</text>
+    <text x="12" y="92" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">pushes until checked:</text>
+
+    <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
+    <text x="20" y="121" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">lessons.mjs &lt;topics&gt;</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">--section N rules</text>
+    <text x="20" y="151" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">--checked sec N les M</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="380" y1="152" x2="398" y2="152" stroke="#312E81" stroke-width="2"/>
+  <polygon points="395,147 403,152 395,157" fill="#818CF8"/>
+  <circle class="hp-2" cx="382" cy="152" r="3.8" fill="#C7D2FE"/>
+
+  <!-- ==================== STAGE 3: BUILD & GAME SUITES ==================== -->
+  <g class="st-3" transform="translate(404, 66)">
+    <rect width="168" height="172" rx="10" fill="url(#cardGrad)" stroke="#D97706" stroke-width="1.5"/>
+    <rect width="168" height="5" rx="2.5" fill="#F59E0B"/>
+    <rect x="12" y="16" width="58" height="20" rx="5" fill="#3B2106" stroke="#B45309" stroke-width="1"/>
+    <text x="41" y="30" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">STAGE 3</text>
+    <text x="156" y="30" text-anchor="end" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">game CI</text>
+
+    <text x="12" y="56" fill="#F8FAFC" font-family="Segoe UI, -apple-system, sans-serif" font-size="14" font-weight="700">Code &amp; Game Tests</text>
+    <text x="12" y="76" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">Headless play-mode &amp;</text>
+    <text x="12" y="92" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">browser verification:</text>
+
+    <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
+    <text x="20" y="121" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">307 Unity scenarios</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">408 Playwright CI specs</text>
+    <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">65,572 RPG assertions</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="572" y1="152" x2="590" y2="152" stroke="#78350F" stroke-width="2"/>
+  <polygon points="587,147 595,152 587,157" fill="#F59E0B"/>
+  <circle class="hp-3" cx="574" cy="152" r="3.8" fill="#FDE68A"/>
+
+  <!-- ==================== STAGE 4: LIVE LINT & WATCHES ==================== -->
+  <g class="st-4" transform="translate(596, 66)">
+    <rect width="168" height="172" rx="10" fill="url(#cardGrad)" stroke="#059669" stroke-width="1.5"/>
+    <rect width="168" height="5" rx="2.5" fill="#34D399"/>
+    <rect x="12" y="16" width="58" height="20" rx="5" fill="#063224" stroke="#047857" stroke-width="1"/>
+    <text x="41" y="30" text-anchor="middle" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">STAGE 4</text>
+    <text x="156" y="30" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">hooks</text>
+
+    <text x="12" y="56" fill="#F8FAFC" font-family="Segoe UI, -apple-system, sans-serif" font-size="14" font-weight="700">Lint &amp; Watches</text>
+    <text x="12" y="76" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">Catches drift, budgets &amp;</text>
+    <text x="12" y="92" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">compaction thresholds:</text>
+
+    <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
+    <text x="20" y="121" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">--lint &amp; --doctor CI</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">85 / 90 / 95% ctx watch</text>
+    <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">Commit &amp; reboot watch</text>
+  </g>
+
+  <!-- Connector 4 -> 5 -->
+  <line x1="764" y1="152" x2="782" y2="152" stroke="#065F46" stroke-width="2"/>
+  <polygon points="779,147 787,152 779,157" fill="#34D399"/>
+  <circle class="hp-4" cx="766" cy="152" r="3.8" fill="#A7F3D0"/>
+
+  <!-- ==================== STAGE 5: CHECKPOINT & PROMOTE ==================== -->
+  <g class="st-5" transform="translate(788, 66)">
+    <rect width="152" height="172" rx="10" fill="url(#cardGrad)" stroke="#0D9488" stroke-width="1.5"/>
+    <rect width="152" height="5" rx="2.5" fill="#2DD4BF"/>
+    <rect x="12" y="16" width="58" height="20" rx="5" fill="#083330" stroke="#0F766E" stroke-width="1"/>
+    <text x="41" y="30" text-anchor="middle" fill="#99F6E4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">STAGE 5</text>
+    <text x="140" y="30" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">sandbox</text>
+
+    <text x="12" y="56" fill="#F8FAFC" font-family="Segoe UI, -apple-system, sans-serif" font-size="14" font-weight="700">Save &amp; Promote</text>
+    <text x="12" y="76" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">Atomic state write &amp;</text>
+    <text x="12" y="92" fill="#94A3B8" font-family="Segoe UI, -apple-system, sans-serif" font-size="11.5">playbook promotion:</text>
+
+    <rect x="12" y="104" width="128" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
+    <text x="18" y="121" fill="#99F6E4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">node --permission</text>
+    <text x="18" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">Exit 3 / Exit 4 guard</text>
+    <text x="18" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">LESSONS -&gt; PLAYBOOK</text>
+  </g>
+
+  <!-- ==================== FEEDBACK RETURN BUS ==================== -->
+  <path d="M 864 238 L 864 292 Q 864 302 854 302 L 114 302 Q 104 302 104 292 L 104 246" fill="none" stroke="#172A46" stroke-width="3"/>
+  <path class="ret-line" d="M 864 238 L 864 292 Q 864 302 854 302 L 114 302 Q 104 302 104 292 L 104 246" fill="none" stroke="url(#loopGrad)" stroke-width="2"/>
+  <polygon points="99,249 104,239 109,249" fill="#38BDF8"/>
+  <circle class="ret-pkt" cx="840" cy="302" r="4.5" fill="#2DD4BF"/>
+
+  <!-- Feedback Pill Label Centered on Return Bus -->
+  <rect x="266" y="289" width="428" height="24" rx="12" fill="#091324" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="480" y="305" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="600">NEXT SESSION / COMPACTION RESUME · ZERO LOST CONTEXT OR REPEATED BUGS</text>
+</svg>

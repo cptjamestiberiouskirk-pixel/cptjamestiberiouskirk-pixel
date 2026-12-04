@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="0 0 125 28" role="img" aria-label="C# / Unity 6">
+  <title>C# / Unity 6</title>
+  <rect width="125" height="28" rx="5" fill="#1E293B"/>
+  <rect x="0.5" y="0.5" width="124" height="27" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+  <g transform="translate(11, 7) scale(0.875)" color="#ffffff"><path d="M8 1.6L13.6 4.8V11.2L8 14.4L2.4 11.2V4.8L8 1.6ZM8 3.5L4.3 5.6L8 7.7L11.7 5.6L8 3.5ZM3.8 6.9V10.4L7.2 12.4V8.9L3.8 6.9ZM12.2 6.9L8.8 8.9V12.4L12.2 10.4V6.9Z" fill="currentColor"/></g>
+  <text x="72.5" y="18" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15">C# / UNITY 6</text>
+</svg>
