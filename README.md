@@ -43,13 +43,13 @@
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/actions/workflows/tests.yml"><img src="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/actions/workflows/tests.yml/badge.svg" alt="tests" /></a>
         <img src="assets/badges/node-22.svg" alt="Node.js >=22" />
-        <img src="assets/badges/agents-cc-codex.svg" alt="Claude Code and Codex" />
+        <img src="assets/badges/agents-all.svg" alt="Claude Code, Codex, Antigravity" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, and repo-file agents. Blocks edits and commits until applicable rules are recorded by number, lints rules and budgets after edits or in CI, and hardens reads against untrusted repo paths.</p>
+      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, Antigravity, and repo-file agents. Blocks edits and commits until applicable rules are recorded by number, lints rules and budgets after edits or in CI, and hardens reads against untrusted repo paths.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned"><strong>Repository</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.5.0)</strong></a> ·
+        <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.7.0)</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/blob/main/SECURITY.md"><strong>Security</strong></a>
       </p>
     </td>
