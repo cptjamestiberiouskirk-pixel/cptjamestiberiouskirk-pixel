@@ -99,8 +99,8 @@
 
     <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
     <text x="20" y="121" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">&lt; 8,500 char handoff.md</text>
-    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">+ 10 commits since HEAD</text>
-    <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">+ peers active in 3h</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">+ 10 commits &amp; 3h peers</text>
+    <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.0">trailmark CLI &amp; doctor</text>
   </g>
 
   <!-- Connector 1 -> 2 -->
@@ -122,7 +122,7 @@
 
     <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
     <text x="20" y="121" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">lessons.mjs &lt;topics&gt;</text>
-    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">--section N rules</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.0">--section N &amp; --review</text>
     <text x="20" y="151" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">--checked sec N les M</text>
   </g>
 
@@ -145,7 +145,7 @@
 
     <rect x="12" y="104" width="144" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
     <text x="20" y="121" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">307 Unity scenarios</text>
-    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">408 Playwright CI specs</text>
+    <text x="20" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">408 / 667 PW specs</text>
     <text x="20" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.2">65,572 RPG assertions</text>
   </g>
 
@@ -191,7 +191,7 @@
 
     <rect x="12" y="104" width="128" height="56" rx="6" fill="#070E1B" stroke="#1B2E4B" stroke-width="1"/>
     <text x="18" y="121" fill="#99F6E4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">node --permission</text>
-    <text x="18" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">Exit 3 / Exit 4 guard</text>
+    <text x="18" y="136" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.0">Quick patch &amp; Exit 3/4</text>
     <text x="18" y="151" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">LESSONS -&gt; PLAYBOOK</text>
   </g>
 

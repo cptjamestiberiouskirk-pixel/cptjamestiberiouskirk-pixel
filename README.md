@@ -31,7 +31,7 @@
         <img src="assets/badges/agents-all.svg" alt="Claude Code, Codex, Antigravity" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>Shared per-repo handoff notes across Claude Code, Codex, and Antigravity. Parallel sessions and worktrees share state without overwriting each other's lines, hooks ask for checkpoints before reboots (and before auto-compaction in Claude Code and Antigravity, with state handed back afterwards), and writes run under Node's permission model with no network access.</p>
+      <p>Shared per-repo handoff notes across Claude Code, Codex, and Antigravity, with no background daemon, npm dependencies, or extra model calls. Parallel sessions and worktrees run full checkpoints or quick patches (<code>mark-done</code>, <code>add-decision</code>, <code>set-next</code>) without overwriting each other's lines, search history via BM25 + recency <code>recall</code>, set up or audit repos with the <code>trailmark</code> CLI (<code>install</code>, <code>init</code>, <code>doctor</code>), and write under Node's permission model with zero network access.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest"><strong>Latest Release (v0.6.3)</strong></a> ·
@@ -46,7 +46,7 @@
         <img src="assets/badges/agents-all.svg" alt="Claude Code, Codex, Antigravity" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, Antigravity, and repo-file agents. Blocks edits and commits until applicable rules are recorded by number, lints rules and budgets after edits or in CI, and hardens reads against untrusted repo paths.</p>
+      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, Antigravity, and repo-file agents. Holds edits and commits until applicable rules are recorded by number, tracks <code>Enforced by</code> tests and hooks, proposes promotions and catches unlogged corrections on request (<code>--review</code>, <code>--recent</code>), lints rules in CI, and never executes untrusted repo scripts.</p>
       <p>
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned"><strong>Repository</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.7.0)</strong></a> ·
@@ -83,7 +83,7 @@
         <img src="assets/badges/vite-playwright.svg" alt="Vite and Playwright" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune lasers to rock frequencies, walk 9 station terminals, move up through 7 hulls, build outposts, jump to Vael, and run the 3-stage Cinder Rift. Tested in Chromium with 408 Playwright tests in CI (571 defined with opt-in probes).</p>
+      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune lasers to rock frequencies, walk 9 station terminals, move up through 7 hulls, build outposts, jump to Vael, and run the 3-stage Cinder Rift. Tested in Chromium with 408 Playwright tests in CI (667 defined with opt-in probes).</p>
       <p>
         <a href="https://cptjamestiberiouskirk-pixel.github.io/deep-belt/"><strong>Play Live in Browser</strong></a> ·
         <a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt"><strong>Repository</strong></a>
@@ -132,9 +132,9 @@ Both agent plugins grew out of working on the game repos above, so new sessions 
   <img src="assets/workflow-architecture.svg" width="100%" alt="Animated five-stage closed-loop agent workflow: Session Start injects Trailmark handoff and commits, PreToolUse Lessons Gate enforces numeric rule checks, Automated Game and CLI Tests validate changes, PostToolUse Lint and Context Watches monitor progress, and Sandboxed Checkpoints feed back into the next session" />
 </p>
 
-- **Session handoffs ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark)):** Claude Code, Codex, and Antigravity share one version-checked handoff per repo without clobbering each other's lines. Sessions start with the note plus commits made since the handoff's `HEAD`, get checkpoint reminders at milestones and before reboots (plus pre-compaction prompts and post-compaction hand-back in Claude Code and Antigravity), and run writes inside the memory folder under Node's permission model.
-- **Lessons and rules ([lessons-learned](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned)):** When an agent makes a mistake, the fix and its root cause go into `LESSONS.md`. Lessons seen twice move into `PLAYBOOK.md`, hooks gate edits and commits on a numeric `--checked` record, and `--doctor` checks rule health in CI.
-- **Automated game tests:** Test suites keep mechanics working during agent refactors: 276 test scenarios (1,513 checks on v1.4.0; 307 on master) in Unity for `starflight-unity-port`, 408 Playwright browser tests in CI (571 defined with opt-in probes) for `deep-belt`, and 65,572 assertions across 49 suites for `starflight-junior-crew-public`.
+- **Session handoffs ([trailmark](https://github.com/cptjamestiberiouskirk-pixel/trailmark)):** Claude Code, Codex, and Antigravity share one version-checked handoff per repo without clobbering each other's lines across full rewrites and quick patches (`mark-done`, `add-decision`, `set-next`). Sessions start with the note plus commits made since the handoff's `HEAD`, search past work with BM25 + recency `recall`, get checkpoint reminders at milestones, before reboots, and before auto-compaction (with post-compaction hand-back in Claude Code and Antigravity), and run writes inside the memory folder under Node's permission model.
+- **Lessons and rules ([lessons-learned](https://github.com/cptjamestiberiouskirk-pixel/lessons-learned)):** When an agent makes a mistake, the fix and its root cause go into `LESSONS.md` (with optional `Enforced by` links to tests or hooks). Lessons seen twice move into `PLAYBOOK.md`, hooks gate edits and commits on a numeric `--checked` record, the review skill surfaces promotion leads and unlogged user corrections without executing repo scripts, and `--doctor` checks rule health in CI.
+- **Automated game tests:** Test suites keep mechanics working during agent refactors: 276 test scenarios (1,513 checks on v1.4.0; 307 on master) in Unity for `starflight-unity-port`, 408 Playwright browser tests in CI (667 defined with opt-in probes) for `deep-belt`, and 65,572 assertions across 49 suites for `starflight-junior-crew-public`.
 
 ---
 
