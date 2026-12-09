@@ -31,12 +31,7 @@
         <img src="assets/badges/agents-all.svg" alt="Claude Code, Codex, Antigravity" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>Shared per-repo handoff notes across Claude Code, Codex, and Antigravity, with no background daemon, npm dependencies, or extra model calls. Parallel sessions and worktrees run full checkpoints or quick patches (<code>mark-done</code>, <code>add-decision</code>, <code>set-next</code>) without overwriting each other's lines, search history via BM25 + recency <code>recall</code>, set up or audit repos with the <code>trailmark</code> CLI (<code>install</code>, <code>init</code>, <code>doctor</code>), and write under Node's permission model with zero network access.</p>
-      <p>
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark"><strong>Repository</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest"><strong>Latest Release (v0.6.3)</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/blob/main/MANUAL.md"><strong>Manual</strong></a>
-      </p>
+      <p>Shared per-repo handoff notes for Claude Code, Codex, and Antigravity, with no daemon, npm dependencies, or extra model calls. Parallel sessions and worktrees run full checkpoints or quick patches (<code>mark-done</code>, <code>add-decision</code>, <code>set-next</code>) without clobbering each other's lines, search via BM25 + recency <code>recall</code>, run <code>trailmark</code> (<code>install</code>, <code>init</code>, <code>doctor</code>), and write under Node's permission model.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned">lessons-learned</a></h3>
@@ -46,12 +41,19 @@
         <img src="assets/badges/agents-all.svg" alt="Claude Code, Codex, Antigravity" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, Antigravity, and repo-file agents. Holds edits and commits until applicable rules are recorded by number, tracks <code>Enforced by</code> tests and hooks, proposes promotions and catches unlogged corrections on request (<code>--review</code>, <code>--recent</code>), lints rules in CI, and never executes untrusted repo scripts.</p>
-      <p>
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned"><strong>Repository</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.7.0)</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/blob/main/SECURITY.md"><strong>Security</strong></a>
-      </p>
+      <p>A lessons log (<code>LESSONS.md</code>), playbook (<code>PLAYBOOK.md</code>), and lookup gate for Claude Code, Codex, Antigravity, and repo-file agents. Holds edits and commits until applicable rules are recorded by number, tracks <code>Enforced by</code> tests and hooks, surfaces promotion leads and unlogged corrections on request (<code>--review</code>, <code>--recent</code>), checks rules in CI (<code>--doctor</code>), and never executes untrusted repo scripts.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark"><strong>Repository</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/releases/latest"><strong>Latest Release (v0.6.3)</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/trailmark/blob/main/MANUAL.md"><strong>Manual</strong></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned"><strong>Repository</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/releases/latest"><strong>Latest Release (v0.7.0)</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/lessons-learned/blob/main/SECURITY.md"><strong>Security</strong></a>
     </td>
   </tr>
 </table>
@@ -68,12 +70,7 @@
         <img src="assets/badges/platform-win64.svg" alt="Windows x64" />
         <img src="assets/badges/license-unlicense.svg" alt="Unlicense" />
       </p>
-      <p>A 3D remake of 1986 <em>Starflight</em> in Unity 6 across all 270 star systems and 811 deterministic planets. Covers all 96/96 roadmap items from the original game and its code, with GPU planet shaders, 3D ships and lifeforms, 15 dark/light UI color schemes, custom audio, and a headless play-mode test harness (276 scenarios and 1,513 checks on v1.4.0; 307 scenarios on master).</p>
-      <p>
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/releases/latest"><strong>Download Win64 (v1.4.0)</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port"><strong>Repository</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/blob/master/docs/MANUAL.md"><strong>Player's Manual</strong></a>
-      </p>
+      <p>A 3D remake of 1986 <em>Starflight</em> in Unity 6 across all 270 star systems and 811 deterministic planets. Covers all 96/96 roadmap items from the original game and its code, with GPU planet shaders, 3D ships and lifeforms, 15 UI color schemes, custom audio, and a headless play-mode test harness (276 scenarios on v1.4.0; 307 on master).</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt">deep-belt</a></h3>
@@ -83,11 +80,18 @@
         <img src="assets/badges/vite-playwright.svg" alt="Vite and Playwright" />
         <img src="assets/badges/license-mit.svg" alt="MIT License" />
       </p>
-      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune lasers to rock frequencies, walk 9 station terminals, move up through 7 hulls, build outposts, jump to Vael, and run the 3-stage Cinder Rift. Tested in Chromium with 408 Playwright tests in CI (667 defined with opt-in probes).</p>
-      <p>
-        <a href="https://cptjamestiberiouskirk-pixel.github.io/deep-belt/"><strong>Play Live in Browser</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt"><strong>Repository</strong></a>
-      </p>
+      <p>A self-contained 2D browser space mining and industrial sandbox built with TypeScript and React 19. Tune mining lasers to rock frequencies, walk 9 station terminals, move up through 7 ship hulls, build automated outposts, jump to Vael, and run the 3-stage Cinder Rift. Tested in Chromium with 408 Playwright tests in CI (667 defined with opt-in probes).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/releases/latest"><strong>Download Win64 (v1.4.0)</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port"><strong>Repository</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-unity-port/blob/master/docs/MANUAL.md"><strong>Player's Manual</strong></a>
+    </td>
+    <td width="50%">
+      <a href="https://cptjamestiberiouskirk-pixel.github.io/deep-belt/"><strong>Play Live in Browser</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/deep-belt"><strong>Repository</strong></a>
     </td>
   </tr>
   <tr>
@@ -99,12 +103,7 @@
         <img src="assets/badges/status-preview.svg" alt="Source-Available Preview" />
         <img src="assets/badges/license-personal.svg" alt="Source-Available Personal-Use License" />
       </p>
-      <p>A space exploration RPG inspired by 1986 <em>Starflight</em>, with 75 animated portraits across 5 species, 6 unique bridge posts, 3,672 ship hull masters, Kepler orbits, streamed voice comms, and surface rover expeditions. Source-available preview for personal play; see LICENSE.md.</p>
-      <p>
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public"><strong>Repository</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public/blob/main/PLAYER_GUIDE.md"><strong>Player Guide</strong></a> ·
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public/blob/main/LICENSE.md"><strong>License</strong></a>
-      </p>
+      <p>A space exploration RPG inspired by 1986 <em>Starflight</em>, with 75 animated portraits across 5 species, 6 bridge posts, 3,672 ship hull masters, Kepler orbits, streamed voice comms, and surface rover expeditions. Source-available preview for personal play; see LICENSE.md.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices">starflight-dispatch-voices</a></h3>
@@ -114,10 +113,19 @@
         <img src="assets/badges/index-fnv1a.svg" alt="FNV-1a 32-bit Hash" />
         <img src="assets/badges/license-personal.svg" alt="Source-Available Personal-Use" />
       </p>
-      <p>Zero-manifest voice repository for <em>Starflight: Junior Crew</em>: 552 alien and captain comm lines by ID plus 972 bridge banter clips addressed by the 32-bit FNV-1a UTF-8 hash of their text, streamed via Web Audio with two 40-entry LRU caches.</p>
-      <p>
-        <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices"><strong>Repository</strong></a>
-      </p>
+      <p>Zero-manifest voice pack for <em>Starflight: Junior Crew</em>, holding 1,524 MP3 clips (552 alien and captain comm lines by ID plus 972 bridge banter lines addressed by the 32-bit FNV-1a UTF-8 hash of their text) streamed via Web Audio with two 40-entry LRU caches.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public"><strong>Repository</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public/blob/main/PLAYER_GUIDE.md"><strong>Player Guide</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-junior-crew-public/blob/main/LICENSE.md"><strong>License</strong></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices"><strong>Repository</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices/blob/main/ATTRIBUTION.md"><strong>Attribution</strong></a> ·
+      <a href="https://github.com/cptjamestiberiouskirk-pixel/starflight-dispatch-voices/blob/main/LICENSE.md"><strong>License</strong></a>
     </td>
   </tr>
 </table>
